@@ -1,2 +1,4 @@
 2026-02-26
 Version 1.0 – Project initialized
+2026-02-26
+Version 1.1 – Added features section to README
